@@ -1,0 +1,12 @@
+pkgname=canon-printer-mg4170
+version=1.0.0
+revision=1
+short_desc="Canon MG4170 Printer Driver"
+maintainer="Kasane Teto <teto@tetopkg>"
+license="Proprietary"
+homepage="https://www.canon.com/"
+distfiles="https://pub.moedev.eu.org/CanonDrivers/Canon.MG4170.exe"
+installer_type="exe"
+installer_flavor="/s"
+arch="x86_64"
+main_exe="Canon.MG4170.exe"

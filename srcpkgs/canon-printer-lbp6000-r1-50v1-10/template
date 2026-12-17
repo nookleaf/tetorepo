@@ -1,0 +1,12 @@
+pkgname=canon-printer-lbp6000-r1-50v1-10
+version=1.0.0
+revision=1
+short_desc="Canon LBP6000 R1 50V1 10 Printer Driver"
+maintainer="Kasane Teto <teto@tetopkg>"
+license="Proprietary"
+homepage="https://www.canon.com/"
+distfiles="https://pub.moedev.eu.org/CanonDrivers/Canon.LBP6000.R1.50V1.10.x64.exe"
+installer_type="exe"
+installer_flavor="/s"
+arch="x86_64"
+main_exe="Canon.LBP6000.R1.50V1.10.x64.exe"

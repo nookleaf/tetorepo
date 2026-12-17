@@ -1,0 +1,12 @@
+pkgname=canon-printer-imageclass-mf3010-3-901
+version=1.0.0
+revision=1
+short_desc="Canon imageCLASS MF3010 3 901 Printer Driver"
+maintainer="Kasane Teto <teto@tetopkg>"
+license="Proprietary"
+homepage="https://www.canon.com/"
+distfiles="https://pub.moedev.eu.org/CanonDrivers/Canon.imageCLASS.MF3010.3.901.x64.exe"
+installer_type="exe"
+installer_flavor="/s"
+arch="x86_64"
+main_exe="Canon.imageCLASS.MF3010.3.901.x64.exe"

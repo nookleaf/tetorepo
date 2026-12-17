@@ -1,0 +1,12 @@
+pkgname=canon-printer-1600
+version=1.0.0
+revision=1
+short_desc="Canon 1600 Printer Driver"
+maintainer="Kasane Teto <teto@tetopkg>"
+license="Proprietary"
+homepage="https://www.canon.com/"
+distfiles="https://pub.moedev.eu.org/CanonDrivers/Canon.1600.Printer.x64.exe"
+installer_type="exe"
+installer_flavor="/s"
+arch="x86_64"
+main_exe="Canon.1600.Printer.x64.exe"

@@ -1,0 +1,12 @@
+pkgname=canon-printer-mf645cx
+version=1.0.0
+revision=1
+short_desc="Canon MF645Cx Printer Driver"
+maintainer="Kasane Teto <teto@tetopkg>"
+license="Proprietary"
+homepage="https://www.canon.com/"
+distfiles="https://pub.moedev.eu.org/CanonDrivers/Canon.MF645Cx.exe"
+installer_type="exe"
+installer_flavor="/s"
+arch="x86_64"
+main_exe="Canon.MF645Cx.exe"
